@@ -2,15 +2,27 @@
   "reviews": [
     {
       "name": "Etsy Customer",
-      "product": "Elgato Facecam 4K Privacy Cover",
+      "product": "Grid Cover for Elgato Key Light Air",
       "rating": 5,
-      "text": "Great product and of higher quality than expected."
+      "text": "Great product that fit perfectly"
     },
     {
       "name": "Etsy Customer",
-      "product": "Elgato Prompter XL Camera Plate for Faceca...",
+      "product": "Mount for Elgato HD60 X / 4K X / 4K S",
       "rating": 5,
-      "text": "Good quality and perfect fit."
+      "text": "works great, helped me save desk space"
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Elgato Prompter Camera Plates",
+      "rating": 5,
+      "text": "This product works great, it cover the light the brio display and fit very snug into the elgato prompter. This is a must have for Logitech brio webcam and the elgato prompter!"
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Spotify Car Thing Tripod (1/4\"-20) Adapter",
+      "rating": 5,
+      "text": "The part just clicked in like the \"manufactures\" part."
     },
     {
       "name": "Etsy Customer",
@@ -20,15 +32,9 @@
     },
     {
       "name": "Etsy Customer",
-      "product": "Grid Cover for Elgato Key Light Air",
+      "product": "Elgato Facecam Pro Privacy Cover",
       "rating": 5,
-      "text": "Great product that fit perfectly"
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Secretlab MAGNUS Mount for SteelSeries Arc...",
-      "rating": 5,
-      "text": "Was perfect for my desk and I even got one for my brother. Nothing bad to say about it"
+      "text": "Fast shipping and good quality."
     },
     {
       "name": "Etsy Customer",
@@ -38,33 +44,9 @@
     },
     {
       "name": "Etsy Customer",
-      "product": "Grid Cover for Elgato Key Light",
+      "product": "this item",
       "rating": 5,
-      "text": "The fit on this honeycomb grid was perfect—it looks like it came with the light. I like how it keeps my face well lit while stopping the light from spilling onto my background. Now my colored lights and star projector stand out more instead of getting washed out. Small upgrade, noticeable difference in my setup."
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Elgato Prompter XL Camera Plate for Faceca...",
-      "rating": 5,
-      "text": "Very good quality print, holds the camera very securely and there is no light leakage anywhere. A huge upgrade for the Prompter XL."
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Elgato Prompter Camera Plates",
-      "rating": 5,
-      "text": "Finally, my prompter is shroudless! Great product."
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Secretlab MAGNUS Mount for SteelSeries Arc...",
-      "rating": 5,
-      "text": "Shipped quickly and item matches description perfectly."
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Under-Desk Mount for Elgato Wave XLR Pro",
-      "rating": 5,
-      "text": "Item holds the Wave XLR Pro great! Heat warped my item in transit and the seller took care of it. Awesome support!"
+      "text": "Very nice holder for my spare batteries"
     },
     {
       "name": "Etsy Customer",
@@ -74,51 +56,69 @@
     },
     {
       "name": "Etsy Customer",
-      "product": "Secretlab MAGNUS Mount for SteelSeries Arc...",
-      "rating": 5,
-      "text": "Very good just what I needed"
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "this item",
-      "rating": 5,
-      "text": "Very well designed and high quality! This will definitely come in handy."
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Secretlab MAGNUS Mount for SteelSeries Arc...",
-      "rating": 5,
-      "text": "Great holder highly recommend it!"
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Elgato Prompter Camera Plates",
-      "rating": 5,
-      "text": "Literally perfect fit with no reflection concerns."
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Under-Desk Mount for Elgato Wave XLR",
-      "rating": 5,
-      "text": "Fit WaveXLR perfectly! Love it (:"
-    },
-    {
-      "name": "Etsy Customer",
-      "product": "Under-Desk Mount for Elgato Wave XLR Pro",
-      "rating": 5,
-      "text": "Exactly what I needed and good quality."
-    },
-    {
-      "name": "Etsy Customer",
       "product": "Grid Cover for Elgato Key Light",
       "rating": 5,
       "text": "Great product! elgato is missing out not making these for their products!"
     },
     {
       "name": "Etsy Customer",
-      "product": "Mount for Elgato HD60 X / 4K X / 4K S",
+      "product": "Elgato Prompter Camera Plates",
       "rating": 5,
       "text": "All good quality and good service."
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Under-Desk Mount for SteelSeries Arctis No...",
+      "rating": 5,
+      "text": "Parfait encore un grand merci !"
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Secretlab MAGNUS Mount for SteelSeries Arc...",
+      "rating": 5,
+      "text": "Very good just what I needed"
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Grid Cover for Elgato Key Light",
+      "rating": 5,
+      "text": "Parfait encore un grand merci !"
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "1/4\"-20 Mount for Elgato Stream Deck Mk.2",
+      "rating": 5,
+      "text": "Great product and service. Thank you!"
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Secretlab MAGNUS Mount for Elgato Stream D...",
+      "rating": 5,
+      "text": "Amazing product! I have already gotten so many compliments regarding how clean my set up is. A must have if you own a SecretLab Magnus desk and a Stream Deck!"
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Secretlab MAGNUS Mount for SteelSeries Arc...",
+      "rating": 5,
+      "text": "Really good I use it every day perfect for the desk"
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Microsoft LifeCam HD-3000 Privacy Cover",
+      "rating": 5,
+      "text": "Very well designed and high quality! This will definitely come in handy."
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Elgato Prompter Privacy Cover",
+      "rating": 5,
+      "text": "All good quality and good service."
+    },
+    {
+      "name": "Etsy Customer",
+      "product": "Elgato Prompter XL Camera Plate for Faceca...",
+      "rating": 5,
+      "text": "Good quality and perfect fit."
     }
   ]
 }
