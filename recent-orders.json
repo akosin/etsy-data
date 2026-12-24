@@ -1,34 +1,3 @@
 {
-  "orders": [
-    {
-      "text": "Jamie just purchased Secretlab MAGNUS Mount for Elgato Wave XLR Pro"
-    },
-    {
-      "text": "Zack just purchased Elgato Facecam 4K Privacy Cover"
-    },
-    {
-      "text": "Casey just purchased Secretlab MAGNUS Mount for SteelSeries Arctis Nova Pro / Elite / Omni"
-    },
-    {
-      "text": "Matt just purchased Secretlab MAGNUS Mount for Elgato HD60 X / 4K X / 4K S"
-    },
-    {
-      "text": "Stephen just purchased Skadis/Uppspel XBOX Elite Charging Mount"
-    },
-    {
-      "text": "John just purchased Grid Cover for Elgato Key Light"
-    },
-    {
-      "text": "Jamie just purchased Secretlab MAGNUS Mount for Elgato HD60 X / 4K X / 4K S"
-    },
-    {
-      "text": "Gino just purchased Secretlab MAGNUS Mount for Elgato Stream Deck XL"
-    },
-    {
-      "text": "Eric just purchased Secretlab MAGNUS Mount for Elgato Stream Deck +"
-    },
-    {
-      "text": "David just purchased Under-Desk Mount for Elgato Stream Deck XL"
-    }
-  ]
+  "orders": []
 }
