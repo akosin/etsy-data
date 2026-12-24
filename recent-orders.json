@@ -1,25 +1,16 @@
 {
   "orders": [
     {
+      "text": "Stephen just purchased Skadis/Uppspel XBOX Elite Charging Mount"
+    },
+    {
+      "text": "Demetrius just purchased Secretlab MAGNUS Mount for Elgato Stream Deck XL"
+    },
+    {
+      "text": "Joey just purchased Under-Desk Mount for SteelSeries Arctis Nova Pro / Elite / Omni"
+    },
+    {
       "text": "Zack just purchased Elgato Facecam 4K Privacy Cover"
-    },
-    {
-      "text": "Stephen just purchased Skadis/Uppspel GameCube Controller Holder"
-    },
-    {
-      "text": "John just purchased Grid Cover for Elgato Key Light"
-    },
-    {
-      "text": "Jamie just purchased Secretlab MAGNUS Mount for Elgato HD60 X / 4K X / 4K S"
-    },
-    {
-      "text": "David just purchased Under-Desk Mount for Elgato Stream Deck XL"
-    },
-    {
-      "text": "Jamie just purchased Secretlab MAGNUS Mount for Elgato Wave XLR Pro"
-    },
-    {
-      "text": "Grant just purchased Secretlab MAGNUS Controller Holder for PS5, Xbox & Switch"
     },
     {
       "text": "Matt just purchased Secretlab MAGNUS Mount for Elgato HD60 X / 4K X / 4K S"
@@ -28,7 +19,16 @@
       "text": "Stephen just purchased Headphone Holder for IKEA SKÅDIS / UPPSPEL Pegboards"
     },
     {
-      "text": "Joey just purchased Under-Desk Mount for SteelSeries Arctis Nova Pro / Elite / Omni"
+      "text": "Casey just purchased Secretlab MAGNUS Mount for SteelSeries Arctis Nova Pro / Elite / Omni"
+    },
+    {
+      "text": "John just purchased Grid Cover for Elgato Key Light"
+    },
+    {
+      "text": "Burguete just purchased Elgato Prompter Camera Plates"
+    },
+    {
+      "text": "Grant just purchased Secretlab MAGNUS Controller Holder for PS5, Xbox & Switch"
     }
   ]
 }
